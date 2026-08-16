@@ -8,13 +8,31 @@ export default function App() {
     <div className="app-shell">
       <header className="app-header">
         <Link to="/" className="app-header__marca">
-          <span className="app-header__marca-icono" aria-hidden="true" />
-          Parqueadero UTEQ
+          <span className="app-header__marca-icono" aria-hidden="true">U</span>
+          <span className="app-header__marca-texto">
+            <span className="app-header__marca-titulo">UTEQ Smart Parking</span>
+            <span className="app-header__marca-subtitulo">Monitoreo telemático del parqueadero</span>
+          </span>
         </Link>
-        <nav className="app-header__nav">
-          <NavLink to="/" end className={({ isActive }) => (isActive ? 'activo' : '')}>Inicio</NavLink>
-          <NavLink to="/estacionamiento" className={({ isActive }) => (isActive ? 'activo' : '')}>Estacionamiento</NavLink>
-        </nav>
+
+        <div className="app-header__derecha">
+          <nav className="app-header__nav">
+            <NavLink to="/" end className={({ isActive }) => (isActive ? 'activo' : '')}>Resumen</NavLink>
+            <NavLink to="/estacionamiento" className={({ isActive }) => (isActive ? 'activo' : '')}>Parqueadero</NavLink>
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noreferrer"
+              title="Repositorio del proyecto"
+            >
+              Geometría
+            </a>
+          </nav>
+          <span className="estado-rtdb">
+            <span className="estado-rtdb__punto" aria-hidden="true" />
+            RTDB en vivo
+          </span>
+        </div>
       </header>
 
       <Routes>

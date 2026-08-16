@@ -109,3 +109,4 @@ Regla de estado del sensor:
 ```js
 const estado = distanciaDetectada <= 50 ? 'ocupado' : 'libre';
 ```
+aaaa
